@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 FROM php:8.2-apache
 
 # Enable mod_rewrite (cần cho MVC routing)
@@ -26,7 +26,7 @@ RUN chown -R www-data:www-data /var/www/html \
     && chmod -R 755 /var/www/html
 
 EXPOSE 80
-=======
+
 # Dùng PHP + Apache
 FROM php:8.1-apache
 
@@ -48,4 +48,4 @@ RUN chown -R www-data:www-data /var/www/html \
 
 # Expose cổng 80
 EXPOSE 80
->>>>>>> dcea8e81e23200a1ef932b7761314d51206950ef
+
